@@ -2,7 +2,7 @@ import json,os,sys,urllib.request
 M=100000
 N=[0]
 T={}
-L=10000
+L=15000
 def R(s):
  r,j=s//4,s%4
  return r,2*j+(r&1)
